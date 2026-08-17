@@ -5,7 +5,7 @@ Reads the session JSON that Claude Code sends on stdin and prints a two-line,
 width-aware status bar:
 
   ◆ Opus 5 ·high ⚡ │ 📁 ~/code/app │ 🌿 main +2 ~3 ?1 ↑1 │ +156 -23 │ PR #42
-  [██████░░░░░░] 48% 96k/200k │ cache 91% │ 5h 24% ↻1h42m │ 7d 41% │ $0.42 · $14.64/d │ up 12m │ 14:32
+  [██████░░░░░░] 48% 96k/200k │ cache 90% │ 5h 24% ↻1h41m │ 7d 41% │ $0.42 · $2.45/d │ up 12m │ 14:32
 
 Design notes:
   * stdlib only, no `jq`/`ccusage`/network -- runs on every UI event (300ms

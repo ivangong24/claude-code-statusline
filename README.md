@@ -97,6 +97,10 @@ The status line runs on every UI event (Claude Code debounces at 300 ms), so cos
 - **Width-aware.** Every segment carries a drop priority and the line is trimmed to fit `$COLUMNS`, so a narrow pane loses the clock and version — never the model or the context gauge.
 - **Fails quietly.** Empty or malformed stdin, `null` fields early in a session, missing `rate_limits`, non-git and nonexistent directories all render fine; a catch-all prints a minimal line rather than breaking your UI.
 
+## Privacy
+
+The status line makes **no network calls** and sends **no telemetry**. It runs one `git` command (as an argument list, never through a shell) and reads local files. The only thing it writes outside its cache is `~/.claude/statusline-state.json`, a local ledger of session id → cost used for the daily total; delete it any time. Everything it displays comes from the JSON Claude Code hands it on stdin.
+
 ## Configuration
 
 Edit the `CFG` dict at the top of `statusline.py`:
